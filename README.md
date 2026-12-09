@@ -1,4 +1,4 @@
-# Machine-Learning-progect-phase1
+# Machine-Learning-project-phase1
 Machine Learning Final Progect _Intelligent Hospitality Analysis 
 
 ##step 1: Ingestion and data audit
@@ -38,7 +38,7 @@ Programming language: PythonEnvironment Versions
 * Environment: Google Colab
 * Programming Language: Python
 * Python Version: [Python 3.13.18]
-* Libraries and Versions: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
+* Libraries and Versions: Pandas, NumPy, Matplotlib, Scikit-learn.
 
 Execution Instructions
 
