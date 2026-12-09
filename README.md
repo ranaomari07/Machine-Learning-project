@@ -26,3 +26,24 @@ Machine Learning Final Progect _Intelligent Hospitality Analysis
 ##step 12: Numerical tracing and checks
 
 ##step 13: Independent learning
+
+#team members :Rana Alomari ,Mahammad Almasry ,Mahammad Siksek
+
+Dataset link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6297060/
+
+Environment: Google colab
+
+Programming language: PythonEnvironment Versions
+
+* Environment: Google Colab
+* Programming Language: Python
+* Python Version: [Python 3.13.18]
+* Libraries and Versions: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
+
+Execution Instructions
+
+1. Open the phase1.ipynb notebook.
+2. Open it using Google Colab.
+3. Make sure the required datasets are accessible.
+4. Run all notebook cells sequentially, from top to bottom.
+
