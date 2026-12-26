@@ -1,5 +1,5 @@
 # Machine-Learning-project-phase1
-Machine Learning Final Progect _Intelligent Hospitality Analysis 
+Machine Learning Final Project _Intelligent Hospitality Analysis 
 
 ##step 1: Ingestion and data audit
 
@@ -41,6 +41,30 @@ Programming language: PythonEnvironment Versions
 * Libraries and Versions: Pandas, NumPy, Matplotlib, Scikit-learn.
 
 Execution Instructions
+
+## Phase 2 – Machine Learning
+
+The second phase focuses on applying and evaluating machine learning models for classification and regression tasks.
+
+### The work includes:
+- Building baseline models.
+- Implementing different machine learning algorithms.
+- Performing hyperparameter tuning using GridSearchCV.
+- Comparing model performance using cross-validation.
+- Evaluating models using appropriate performance metrics.
+- Analyzing overfitting and underfitting.
+- Performing error analysis.
+- Generating visualizations to analyze and compare model performance.
+- Evaluating the selected models on the test dataset.
+
+### 1. Classification
+The classification task focuses on predicting whether a hotel booking will be canceled (`IsCanceled`).
+
+### 2. Regression
+The regression task focuses on predicting the target variable using regression models.
+
+### 3. Ensemble Learning
+This part focuses on implementing and evaluating ensemble learning methods and comparing their performance with other machine learning models.
 
 1. Open the phase1.ipynb notebook.
 2. Open it using Google Colab.
